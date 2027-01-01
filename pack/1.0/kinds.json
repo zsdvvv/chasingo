@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "ver": "1.0",
+ "note": "종류 꾸러미. 앱·기기·PC가 이 파일 하나를 함께 읽는다. stage: 0 준비 중, 1 시험(모으고 맞히기만, 신고 안 함), 2 골라서 신고. 확실 추천과 자동은 기기마다 쌓인 기록으로 저절로 정해진다.",
+ "recommend_min": 100,
+ "auto_min": 300,
+ "kinds": [
+  {"id": "signal", "rule": "lane", "stage": 2, "name": "깜빡이 미점등", "title": "방향지시등 미점등", "law": "도로교통법 제38조 제1항", "code": "02",
+   "act": "방향지시등을 켜지 않고 {side} 차로로 진로를 변경함", "see": "차선을 넘으며, 넘기 전부터 진로변경을 마칠 때까지 방향지시등이 켜지지 않음",
+   "ask": "깜빡이를 켰나요?",
+   "p": {"look": 3.0, "pre": 2.5, "cover": 0.85, "size": 62, "cut": 0.05, "stay": 6, "move": 0.54, "seen": 0.7, "conf": 0.25, "ego": 0.3, "bend": 0.25, "crowd": 0.25,
+         "amber_on": 10, "bright_on": 16, "amber_off": 9, "bright_off": 16, "beat": 2, "night_sure": false}},
+  {"id": "solid", "rule": "solid", "stage": 1, "name": "실선 차로 변경", "title": "진로변경 금지(백색 실선) 위반", "law": "도로교통법 제14조 제5항", "code": "02",
+   "act": "진로변경이 금지된 백색 실선을 넘어 {side} 차로로 진로를 변경함", "see": "백색 실선을 넘어 옆 차로로 이동함",
+   "ask": "실선을 넘었나요?",
+   "p": {"solid": 0.88, "dash": 0.72, "n": 90, "near": 8.0}},
+  {"id": "red", "rule": "red", "stage": 2, "name": "신호위반", "title": "신호위반", "law": "도로교통법 제5조", "code": "02",
+   "act": "적색 신호에 정지선을 넘어 교차로를 직진 통과함", "see": "적색 신호가 켜진 상태에서 정지선을 넘어 직진함",
+   "ask": "빨간불에 지나갔나요?", "p": {"after": 3.0, "night_sure": false}},
+  {"id": "center", "rule": "center", "stage": 0, "name": "중앙선 침범", "law": "도로교통법 제13조 제3항", "code": "02", "ask": "노란 중앙선을 넘었나요?", "p": {}},
+  {"id": "shoulder", "rule": "shoulder", "stage": 0, "name": "고속도로 갓길", "law": "도로교통법 제60조 제1항", "code": "02", "ask": "갓길로 달렸나요?", "p": {}},
+  {"id": "cutin", "rule": "cutin", "stage": 0, "name": "끼어들기", "law": "도로교통법 제23조", "code": "02", "ask": "끼어들었나요?", "p": {}},
+  {"id": "helmet", "rule": "helmet", "stage": 0, "name": "안전모 미착용", "law": "도로교통법 제50조 제3항", "code": "03", "ask": "안전모를 안 썼나요?", "p": {}}
+ ]
+}
