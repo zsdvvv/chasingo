@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "n": 2,
+ "server": "https://zsdvvv.github.io/chasingo",
+ "pack": {
+  "ver": "1.0",
+  "files": [
+   {
+    "name": "kinds.json",
+    "size": 2586,
+    "sha256": "7c02bab0bc7fc4870e23e4ec064cf0769475290c98d329222848b8c7460955fe"
+   }
+  ]
+ },
+ "android": {
+  "ver": "0.4",
+  "code": 4,
+  "file": "chasingo-0.4.apk",
+  "size": 153067765,
+  "sha256": "4bbd1504d5d5ecd0c5ccd561c6c7bc2725ad08d58564d208f71af1b54650ecf0",
+  "note": "어느 화면에서나 버전 표시, 새 판은 인터넷에서 저절로 받기 · 세로로 세워도 녹화 · 녹화 중인 화면 보기와 접기 · 확실한 것과 판단이 필요한 것 나누기 · 안전신문고가 바뀌면 멈추고 고친 것을 저절로 받기 · 영상을 넣어 판단받기, 장면 지우기, 메뉴 순서 바꾸기",
+  "url": "https://github.com/zsdvvv/chasingo/releases/download/v0.4/chasingo-0.4.apk"
+ }
+}
