@@ -1,6 +1,6 @@
 {
  "format": 1,
- "n": 3,
+ "n": 4,
  "server": "https://zsdvvv.github.io/chasingo",
  "pack": {
   "ver": "1.0",
@@ -13,12 +13,12 @@
   ]
  },
  "android": {
-  "ver": "0.5",
-  "code": 5,
-  "file": "chasingo-0.5.apk",
-  "size": 153103965,
-  "sha256": "45b628a4602fbc2b850c439aaacd71fe4eed5968939f66127fd67de3f8cb6129",
-  "note": "폰 위아래 단추와 겹치지 않음 · 녹화본 메뉴와 사건 기록(시각·위치·복사) · 화면에 차로·깜빡이·번호판 표시 · 맞히기에 길과 설명 · 녹화가 끊기지 않게 고침",
-  "url": "https://github.com/zsdvvv/chasingo/releases/download/v0.5/chasingo-0.5.apk"
+  "ver": "0.6",
+  "code": 6,
+  "file": "chasingo-0.6.apk",
+  "size": 153107397,
+  "sha256": "f4b528a04184d6152c191e31afc8440509f99e08ec9b1baf966bab3c598b4761",
+  "note": "녹화 화질 고르기(4K 선명·절약, QHD, FHD, HD) · 화질마다 몇 시간이 담기는지 표시 · 녹화본을 골라서 한꺼번에 지우기 · 처음 화질을 4K 절약으로 바꿔 두 배 오래 저장",
+  "url": "https://github.com/zsdvvv/chasingo/releases/download/v0.6/chasingo-0.6.apk"
  }
 }
