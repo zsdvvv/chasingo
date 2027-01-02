@@ -1,6 +1,6 @@
 {
  "format": 1,
- "n": 2,
+ "n": 3,
  "server": "https://zsdvvv.github.io/chasingo",
  "pack": {
   "ver": "1.0",
@@ -13,12 +13,12 @@
   ]
  },
  "android": {
-  "ver": "0.4",
-  "code": 4,
-  "file": "chasingo-0.4.apk",
-  "size": 153067765,
-  "sha256": "4bbd1504d5d5ecd0c5ccd561c6c7bc2725ad08d58564d208f71af1b54650ecf0",
-  "note": "어느 화면에서나 버전 표시, 새 판은 인터넷에서 저절로 받기 · 세로로 세워도 녹화 · 녹화 중인 화면 보기와 접기 · 확실한 것과 판단이 필요한 것 나누기 · 안전신문고가 바뀌면 멈추고 고친 것을 저절로 받기 · 영상을 넣어 판단받기, 장면 지우기, 메뉴 순서 바꾸기",
-  "url": "https://github.com/zsdvvv/chasingo/releases/download/v0.4/chasingo-0.4.apk"
+  "ver": "0.5",
+  "code": 5,
+  "file": "chasingo-0.5.apk",
+  "size": 153103965,
+  "sha256": "45b628a4602fbc2b850c439aaacd71fe4eed5968939f66127fd67de3f8cb6129",
+  "note": "폰 위아래 단추와 겹치지 않음 · 녹화본 메뉴와 사건 기록(시각·위치·복사) · 화면에 차로·깜빡이·번호판 표시 · 맞히기에 길과 설명 · 녹화가 끊기지 않게 고침",
+  "url": "https://github.com/zsdvvv/chasingo/releases/download/v0.5/chasingo-0.5.apk"
  }
 }
